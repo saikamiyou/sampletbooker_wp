@@ -1,0 +1,800 @@
+/* --------------------------------
+      検索フォーム横向き仕様のCSS
+      トップ・検索結果共通
+-------------------------------- */
+/* 横向きの検索フォームを有効にするには、この下のorderable_hermesから下の
+search__button_hermes：disabledまでを選択し、有効にする必要があります。
+横向きを有効にする場合は、縦向きの検索フォームをオフ（コメントアウト）にしてください。
+選択の際にコメントは選択しないようご注意ください。 */
+
+/* 選択するのはここから↓ */
+
+.orderable_hermes {
+   display: flex;
+   align-items: center;
+   max-width: 800px;
+   margin: 0 auto;
+   padding: 0 40px;
+}
+
+.orderable__head_hermes {
+   background: #40afe3;
+   padding: 5px 10px;
+   margin-right: 10px;
+   border-radius: 50px;
+   color: white;
+   font-weight: bold;
+}
+
+.orderable__date_hermes {
+   color: #40afe3;
+   font-weight: bold;
+}
+
+.search_hermes {
+   max-width: 800px;
+   display: flex;
+   justify-content: space-between;
+   flex-wrap: wrap;
+   margin: 25px auto;
+   padding: 0 40px;
+}
+
+.search__select_hermes {
+   border-radius: 0;
+   width: 100%;
+   border: 1px solid #40afe3;
+   display: block;
+   padding: 10px;
+}
+
+.search__line_hermes {
+   width: 48%;
+}
+
+.search__station_hermes {
+   width: 49%;
+   display: flex;
+   justify-content: space-between;
+}
+
+.search__start_hermes {
+   width: 49%;
+}
+
+.search__arrival_hermes {
+   width: 49%;
+}
+
+.search__time_hermes {
+   margin-top: 30px;
+   width: 48%;
+}
+
+.search__time-wrapper_hermes {
+   display: flex;
+}
+
+.search__date_hermes {
+   margin-right: 10px;
+   padding-left: 30px;
+}
+
+.search__hour_hermes {
+   width: 50%;
+}
+
+.search__count_hermes {
+   width: 49%;
+   margin-top: 30px;
+}
+
+.search__count-wrapper_hermes {
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+}
+
+.search__count-block_hermes {
+   width: 49%;
+   display: flex;
+   align-items: center;
+}
+
+.search__count-category_hermes {
+   width: 50%;
+   line-height: 1.2;
+   align-items: center;
+   margin: 0;
+}
+
+.search__count-age_hermes {
+   font-size: 12px;
+}
+
+.search__count-select_hermes {
+   flex: 1;
+}
+
+.search__button_hermes {
+   width: 200px;
+   margin: 40px auto 0;
+   padding: 15px 40px;
+   background-color: #40afe3;
+   color: white;
+   font-weight: bold;
+   border: none;
+   display: block;
+}
+
+.search__button_hermes:hover {
+   background-color: #5ed6ff;
+}
+
+.search__button_hermes:disabled {
+   background-color: #bbb;
+   cursor: not-allowed;
+}
+
+@media (max-width:767px) {
+   .orderable_hermes {
+      align-items: center;
+      max-width: 800px;
+      display: flex;
+   }
+
+   .orderable__head_hermes {
+      background: #40afe3;
+      padding: 5px 10px;
+      margin-right: 10px;
+      border-radius: 50px;
+      color: white;
+      font-weight: bold;
+   }
+
+   .orderable__date_hermes {
+      color: #40afe3;
+      font-weight: bold;
+      font-size: smaller;
+      padding-top: 5px;
+   }
+
+   .search_hermes {
+      max-width: 800px;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin: 16px auto;
+      padding: 0 8px;
+   }
+
+   .search__select_hermes {
+      border-radius: 0;
+      width: 100%;
+      border: 1px solid #40afe3;
+      display: block;
+      padding: 8px 2px;
+      margin-bottom: 10px;
+      font-size: 11px;
+   }
+
+   .search__head_hermes {
+      padding-bottom: 3px;
+   }
+
+   .search__station_hermes {
+      display: flex;
+      justify-content: space-between;
+   }
+
+   .search__start_hermes {
+      width: 49%;
+   }
+
+   .search__arrival_hermes {
+      width: 49%;
+   }
+
+   .search__time-wrapper_hermes {
+      display: flex;
+   }
+
+   .search__date_hermes {
+      margin-right: 10px;
+      margin-bottom: 10px;
+   }
+
+   .search__hour_hermes {
+      width: 100%;
+   }
+
+   .search__count-wrapper_hermes {
+      justify-content: space-between;
+   }
+
+   .search__count-block_hermes {
+      display: flex;
+   }
+
+   .search__count-category_hermes {
+      width: 50%;
+      line-height: 1.2;
+      margin: 0px;
+      font-size: 10px;
+   }
+
+   .search__count-age_hermes {
+      font-size: 10px;
+   }
+
+   .search__count-select_hermes {
+      flex: 1;
+   }
+
+   .search__button_hermes {
+      width: 200px;
+      margin: 40px auto 0;
+      padding: 15px 40px;
+      background-color: #5ed6ff;
+      color: white;
+      font-weight: bold;
+      border: none;
+      display: block;
+   }
+
+   .search__button_hermes:disabled {
+      background-color: #bbb;
+      cursor: not-allowed;
+   }
+}
+
+/* ここまで↑ */
+
+
+
+/* --------------------------------
+   検索フォーム縦向き仕様のCSS
+   トップ・検索結果共通
+-------------------------------- */
+/* 縦向きの検索フォームを有効にするには、この下のorderable_hermesから下の
+search__count-category_hermesまでを選択し、「curl+／」を押す必要があります。
+縦向きを有効にする場合は、横向きの検索フォームをオフ（コメントアウト）にしてください。
+オフにするやり方は、有効になっている状態の横向き検索フォームのCSSを選択し「curl+／」を押せばオフにできます。
+選択の際にコメントは選択しないようご注意ください。 */
+
+/* 選択するのはここから↓ */
+
+.orderable_hermes {
+   display: flex;
+   align-items: center;
+   padding: 8px 0px;
+   justify-content: center;
+}
+
+.search_hermes {
+   padding: 24px;
+   background-color: #d8f3ff;
+   color: #333333;
+   font-weight: bold;
+   border-radius: 0px;
+   margin: auto;
+}
+
+.search__line_hermes {
+   width: 98%;
+}
+
+.search__head_hermes {
+   font-size: 20px;
+}
+
+.search__select_hermes {
+   font-size: 15px;
+   border-radius: 0;
+   width: 100%;
+   border: 1px solid #40afe3;
+   display: block;
+   padding: 8px;
+   margin: 4px;
+}
+
+.search__station_hermes {
+   width: 98%;
+   justify-content: space-between;
+}
+
+.search__start_hermes {
+   width: 100%;
+}
+
+.search__start_hermes p {
+   display: none;
+}
+
+.search__arrival_hermes {
+   width: 100%;
+}
+
+.search__arrival_hermes p {
+   display: none;
+}
+
+.search__time_hermes {
+   margin-top: 4px;
+   width: 99%;
+}
+
+.search__time-wrapper_hermes {
+   display: flex;
+}
+
+.search__date_hermes {
+   margin-right: none;
+   padding-left: none;
+}
+
+.search__hour_hermes {
+   width: 60%;
+}
+
+.search__count_hermes {
+   width: 100%;
+}
+
+.search__count-wrapper_hermes {
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-end;
+}
+
+.search__count-block_hermes {
+   width: 80%;
+   display: flex;
+   align-items: center;
+}
+
+.search__count-category_hermes {
+   text-align: center;
+   line-height: 1.2;
+   font-size: 16px;
+}
+
+.search__count-select_hermes {
+   flex: 1;
+   width: 100%;
+}
+
+.search__count-age_hermes {
+   font-size: 12px;
+}
+
+.search__button_hermes {
+   padding: 10px 24px;
+   color: white;
+   font-weight: bold;
+   border: none;
+   display: block;
+   background-color: #40afe3;
+   width: 50%;
+   margin: 24px auto 0px auto;
+   border-radius: 24px;
+   cursor: pointer;
+   font-size: 20px;
+}
+
+.search__button_hermes:disabled {
+   background-color: #777777;
+   cursor: not-allowed;
+}
+
+@media (max-width: 767px) {
+   .search__count-category_hermes {
+      width: 50%;
+      line-height: 1.2;
+      margin: 0px;
+      font-size: 14px;
+   }
+}
+
+/* ここまで↑ */
+
+
+
+/* --------------------------------
+
+         色彩選択のCSS
+
+-------------------------------- */
+
+/* --------------------------------
+      検索フォーム横向きの色
+-------------------------------- */
+.orderable__head_hermes {
+   background: #40afe3;
+   color: white;
+}
+
+.orderable__date_hermes {
+   color: #40afe3;
+}
+
+.search__select_hermes {
+   border: 1px solid #40afe3;
+}
+
+.search__button_hermes {
+   background-color: #40afe3;
+   color: white;
+}
+
+.search__button_hermes:hover {
+   background-color: #5ed6ff;
+}
+
+.search__button_hermes:disabled {
+   background-color: #bbb;
+}
+
+@media (max-width:767px) {
+   .orderable__head_hermes {
+      background: #40afe3;
+      color: white;
+   }
+
+   .orderable__date_hermes {
+      color: #40afe3;
+   }
+
+   .search__select_hermes {
+      border: 1px solid #40afe3;
+   }
+   .search__button_hermes {
+      background-color: #5ed6ff;
+      color: white;
+   }
+
+   .search__button_hermes:disabled {
+      background-color: #bbb;
+   }
+}
+
+/* --------------------------------
+      検索フォーム縦向きの色
+-------------------------------- */
+.search_hermes {
+   background-color: #d8f3ff;
+}
+
+.search__select_hermes {
+   border: 1px solid #40afe3;
+}
+
+.search__button_hermes {
+   background-color: #40afe3;
+}
+
+.search__button_hermes:disabled {
+   background-color: #777777;
+}
+
+
+
+/* --------------------------------
+      新幹線の検索結果の色
+-------------------------------- */
+.research__button_hermes {
+   background-color: #40afe3;
+   color: white;
+}
+
+.research__button_hermes:hover {
+   background-color: #5ed6ff;
+}
+
+.result__row_hermes + .result__row_hermes {
+   border-top: 1px solid rgb(112, 112, 112); 
+}
+
+.maru-hermes {
+   background-color: #40afe3; 
+   color: white;
+}
+
+.maru-hermes:hover {
+   background-color: #5ed6ff;
+}
+
+.sankaku-hermes {
+   background-color: #40afe3; 
+   color: white;
+}
+
+.batsu-hermes {
+   background-color: white;
+   color: black;
+}
+
+.hyphen-hermes {
+   background-color: white;
+   color: black;
+}
+
+
+
+/* --------------------------------
+カートアイコンに注文数を表示する色のCSS
+-------------------------------- */
+.cart__count_hermes {
+   background-color: red;
+   color: #fff;
+}
+
+
+
+/* --------------------------------
+      カート中身の色に関するCSS
+-------------------------------- */
+.cart__table_hermes {
+   border: 1px solid #bbb;
+}
+
+.cart__head_hermes {
+   background-color: #ddd;
+   border: 1px solid #bbb; 
+}
+
+.cart__body_hermes {
+   border-top: 1px solid #bbb;
+   border-right: 1px solid #bbb;
+   border-bottom: 1px solid #bbb;
+   border-left: 1px solid #bbb; 
+}
+
+.cart__ticket_hermes {
+   border-left: 1px solid #bbb;
+}
+
+.cart__unitPrice_hermes {
+   border-left: 1px solid #bbb;
+}
+
+.cart__quantity_hermes {
+   border-left: 1px solid #bbb; 
+}
+
+.cart__total_hermes {
+   border-left: 1px solid #bbb; 
+}
+
+.cart__body_hermes .cart__remove_hermes {
+   color: #40afe3;
+}
+
+.cart__price_hermes {
+   background-color: #eeeeee;
+}
+
+.cart__link_hermes {
+   background: #40afe3;
+   color: white;
+}
+
+.cart__link_hermes:hover {
+   background: #5ed6ff;
+}
+
+div.cart__head_hermes ol li {
+   background: #F4F3F0;
+
+}
+
+
+
+/* -----------------------------------------
+購入手続き中における会員登録選択の色に関するCSS
+----------------------------------------- */
+.category__link_hermes {
+   background-color: #bbb; 
+   color: white;
+}
+
+.category__link_hermes:hover {
+   background-color: #999999;
+}
+
+.category__signin_hermes {
+   background-color: #40afe3;
+   color: white;
+}
+
+.category__signin_hermes:hover {
+   background-color: #5ed6ff;
+}
+
+.category__login_hermes {
+   background-color: #40afe3;
+   color: white;
+}
+
+.category__login_hermes:hover {
+   background-color: #5ed6ff;
+}
+
+
+
+/* ------------------------------------------
+購入手続きにおけるユーザー情報入力の色に関するCSS
+マイページの登録情報を変更するの色に関するCSS
+------------------------------------------ */
+.user__button_hermes {
+   color: white;
+   background-color: #40afe3;
+}
+
+.user__button_hermes:disabled {
+   background-color: #bbb;
+}
+
+.user__error_hermes {
+   color: red;
+}
+
+.require_hermes::after {
+   color: red;
+}
+
+
+
+/* -------------------------------------
+パスワードリセットとログインの色に関するCSS
+------------------------------------- */
+.inquiry__head_hermes {
+   background-color: #ddd;
+   border-left: 4px solid #40afe3;
+}
+
+#show,
+.inquiry__login_hermes {
+   color: white;
+   background-color: #40afe3;
+}
+
+#show,
+.inquiry__login_hermes:hover {
+   background-color: #5ed6ff;
+}
+
+#show,
+.inquiry__login_hermes:disabled {
+   background-color: #bbb;
+}
+
+
+
+/* --------------------------------
+   アカウント登録の色に関するCSS
+-------------------------------- */
+.registered_link_hermes {
+   background-color: #40afe3;
+   color: white;
+}
+
+.registered_link_hermes:hover {
+   background-color: #5ed6ff;
+}
+
+
+
+/* --------------------------------
+      マイページの色に関するCSS
+-------------------------------- */
+.mypage_name_hermes {
+   color: #353535;
+}
+
+
+
+/* --------------------------------
+   マイページ注文履歴の色に関するCSS
+-------------------------------- */
+.myorder__head_hermes {
+   color: #353535;
+}
+
+.user__buttonBack_hermes {
+   background-color: #bbb;
+}
+
+.user__buttonBack_hermes:hover {
+   background-color: #cccccc;
+}
+
+
+
+/* --------------------------------
+   支払い方法と座席選択の色に関するCSS
+-------------------------------- */
+.select__head_hermes {
+   border-left: 4px solid #40afe3;
+}
+
+.select__button_hermes {
+   color: white;
+   background-color: #40afe3;
+}
+
+.select__button_hermes:hover {
+   background-color: #5ed6ff;
+}
+
+
+
+/* --------------------------------
+      注文内容確認の色に関するCSS
+-------------------------------- */
+.confirm__head_hermes {
+   background-color: #ddd;
+   border-left: 4px solid #40afe3;
+}
+
+.confirm__button_hermes {
+   color: white;
+   background-color: #40afe3;
+}
+
+.confirm__button_hermes:hover {
+   background-color: #5ed6ff;
+}
+
+.confirm__button_hermes:disabled {
+   background-color: #bbb;
+}
+
+
+
+/* --------------------------------
+   予約確定後注文詳細の色に関するCSS
+-------------------------------- */
+.show__order_hermes {
+   border: 1px solid #ccc;
+   background-color: #f9f9f9;
+}
+
+.show__body_hermes,
+.show__head_hermes {
+   border: 1px solid #ccc;
+}
+
+.show__caution_hermes {
+   color: red; 
+}
+
+.show__payment_hermes {
+   color: #fff;
+   background-color: #40afe3;
+}
+
+.show__payment_hermes:hover {
+   background-color: #5ed6ff;
+}
+
+
+
+/* --------------------------------
+      決済確認の色に関するCSS
+-------------------------------- */
+.payment__head_hermes {
+   border-bottom: 1px solid #353535;
+}
+
+.payment__button_hermes {
+   color: #353535;
+}
+
+
+
+/* --------------------------------
+      予約照会の色に関するcss
+-------------------------------- */
+.inquiry__error_hermes {
+   color: red;
+}

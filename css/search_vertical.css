@@ -1,0 +1,151 @@
+/* --------------------------------
+    検索フォーム縦向き仕様のCSS
+    トップ・検索結果共通
+-------------------------------- */
+.orderable_hermes {
+    display: flex;
+    align-items: center;
+    padding: 8px 0px;
+    justify-content: center;
+}
+
+.orderable__head_hermes {
+    padding: 5px 10px;
+    margin-right: 10px;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+.orderable__date_hermes {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.search_hermes {
+    padding: 24px;
+    font-weight: bold;
+    border-radius: 0px;
+    margin: auto;
+}
+
+.search__line_hermes {
+    width: 98%;
+}
+
+.search__head_hermes {
+    font-size: 20px;
+}
+
+.search__select_hermes {
+    -webkit-appearance: none;
+    /* Safari用のベンダープレフィックス */
+    -moz-appearance: none;
+    appearance: none;
+    font-size: 15px;
+    border-radius: 0;
+    width: 100%;
+    display: block;
+    padding: 8px;
+    margin: 4px;
+}
+
+.search__station_hermes {
+    width: 98%;
+    justify-content: space-between;
+}
+
+.search__start_hermes {
+    width: 100%;
+}
+
+.search__start_hermes p {
+    display: none;
+}
+
+.search__arrival_hermes {
+    width: 100%;
+}
+
+.search__arrival_hermes p {
+    display: none;
+}
+
+.search__time_hermes {
+    margin-top: 4px;
+    width: 99%;
+}
+
+.search__time-wrapper_hermes {
+    display: flex;
+}
+
+.search__date_hermes {
+    margin-right: none;
+    padding-left: none;
+}
+
+.search__hour_hermes {
+    width: 60%;
+}
+
+.search__count_hermes {
+    width: 100%;
+}
+
+.search__count-wrapper_hermes {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.search__count-block_hermes {
+    width: 80%;
+    display: flex;
+    align-items: center;
+}
+
+.search__count-category_hermes {
+    text-align: center;
+    line-height: 1.2;
+    font-size: 16px;
+}
+
+.search__count-select_hermes {
+    flex: 1;
+    width: 100%;
+}
+
+.search__count-age_hermes {
+    font-size: 12px;
+}
+
+.search__button_hermes {
+    padding: 10px 24px;
+    font-weight: bold;
+    border: none;
+    display: block;
+    width: 50%;
+    margin: 24px auto 0px auto;
+    border-radius: 24px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.search__button_hermes:disabled {
+    cursor: not-allowed;
+}
+
+@media (max-width: 767px) {
+    .search_hermes {
+        padding: 16px;
+    }
+    .search__select_hermes{
+        font-size: 14px;
+    }
+    .search__count-category_hermes {
+        width: 50%;
+        line-height: 1.2;
+        margin: 0px;
+        font-size: 14px;
+    }
+}
